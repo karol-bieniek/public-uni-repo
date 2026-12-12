@@ -16,8 +16,7 @@ Repozytorium obejmuje 4 semestry studiów, prezentując przekrój umiejętności
 | **Sem 2** | [`semester-2/algorithms-and-data-structures/`](semester-2/algorithms-and-data-structures) | Drzewa (AVL/BST), kopce, grafy, sortowania, Turing | Python, Matplotlib |
 | | [`semester-2/oop-c++/`](semester-2/oop-c++) | Symulacja fizyczna epidemii w 2D, idiomy RAII i OOP | C++17/20, CMake, GTest, Pygame |
 | | [`semester-2/computer-architecture/`](semester-2/computer-architecture) | Niskopoziomowy filtr obrazu BMP (x86-32 i x86-64) | Asembler NASM, C99 |
-| **Sem 3** | [`semester-3/online-courses/`](semester-3/online-courses) | Platforma kursowa (React + Spring Boot + Oracle DB) | Java, Spring Boot, React, Docker |
-| | [`semester-3/intro-into-ai/`](semester-3/intro-into-ai) | 7 modeli i algorytmów SI od zera (MLP, Q-Learning, Drzewa) | Python, NumPy, Gymnasium |
+| **Sem 3** | [`semester-3/intro-into-ai/`](semester-3/intro-into-ai) | 7 modeli i algorytmów SI od zera (MLP, Q-Learning, Drzewa) | Python, NumPy, Gymnasium |
 | | [`semester-3/operating-systems/`](semester-3/operating-systems) | Wirtualny system plików i synchronizacja wątków POSIX | C99, C++, Semafory/pthreads POSIX |
 | **Sem 4** | [`semester-4/courses-v2/`](semester-4/courses-v2) | Platforma edukacyjna SaaS z testami automatycznymi E2E | Flask, PostgreSQL, React, Selenium |
 
@@ -72,16 +71,6 @@ Repozytorium obejmuje 4 semestry studiów, prezentując przekrój umiejętności
 ---
 
 ## Semestr 3
-
-### [`semester-3/online-courses`](semester-3/online-courses) — Zespołowa Platforma E-Learningowa (PAP)
-* **Przedmiot:** Programowanie Aplikacji Poprawnych / Projekt Zespołowy
-* **Opis:** Skalowalna platforma edukacyjna stworzona zespołowo w metodyce zwinnej.
-* **Kluczowe osiągnięcia:**
-  - **Backend:** Bezpieczne REST API w Spring Boot, uwierzytelnianie, autoryzacja ról, edytor lekcji, testy wiedzy, czat i transfer plików.
-  - **Frontend:** Aplikacja SPA w React z modułowym routingiem i zarządzaniem stanem.
-  - **Baza danych:** Baza Oracle z triggerami, procedurami i sekwencjami PL/SQL automatyzującymi naliczanie punktów i audyt.
-  - Konteneryzacja całego środowiska za pomocą Docker Compose.
-* **Stos:** Java 17, Spring Boot, React, Oracle DB (PL/SQL), Maven, Docker Compose.
 
 ### [`semester-3/intro-into-ai`](semester-3/intro-into-ai) — Sztuczna Inteligencja od Podstaw
 * **Przedmiot:** Wstęp do Sztucznej Inteligencji (WSI)

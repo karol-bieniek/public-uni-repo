@@ -16,8 +16,7 @@ Spans four semesters showing progression from low-level systems programming (Ass
 | **Sem 2** | [`semester-2/algorithms-and-data-structures/`](semester-2/algorithms-and-data-structures) | Trees (AVL/BST), Heaps, Graphs, Sorting, Turing | Python, Matplotlib |
 | | [`semester-2/oop-c++/`](semester-2/oop-c++) | 2D Epidemic physics simulation, RAII & OOP labs | C++17/20, CMake, GTest, Pygame |
 | | [`semester-2/computer-architecture/`](semester-2/computer-architecture) | Low-level BMP image processor (x86-32 & x86-64) | NASM Assembly, C99 |
-| **Sem 3** | [`semester-3/online-courses/`](semester-3/online-courses) | E-learning platform (React + Spring Boot + Oracle DB) | Java, Spring Boot, React, Docker |
-| | [`semester-3/intro-into-ai/`](semester-3/intro-into-ai) | 7 AI engines from scratch (MLP, Q-Learning, Trees) | Python, NumPy, Gymnasium |
+| **Sem 3** | [`semester-3/intro-into-ai/`](semester-3/intro-into-ai) | 7 AI engines from scratch (MLP, Q-Learning, Trees) | Python, NumPy, Gymnasium |
 | | [`semester-3/operating-systems/`](semester-3/operating-systems) | Virtual File System & POSIX multithreading sync | C99, C++, POSIX Semaphores/pthreads |
 | **Sem 4** | [`semester-4/courses-v2/`](semester-4/courses-v2) | Full-stack learning SaaS with automated E2E tests | Flask, PostgreSQL, React, Selenium |
 
@@ -73,16 +72,6 @@ Spans four semesters showing progression from low-level systems programming (Ass
 
 ## Semester 3
 
-### [`semester-3/online-courses`](semester-3/online-courses) — Full-Stack E-Learning Platform (PAP)
-* **Course:** Software Engineering / Applications Programming
-* **Summary:** Enterprise-style e-learning web platform developed in an Agile team.
-* **Key Achievements:**
-  - **Backend:** Spring Boot REST API with JWT security, role permissions, lesson authoring, quizzes, private chat, and file uploads.
-  - **Frontend:** SPA in React with modular routing and state management.
-  - **Database:** Oracle Database with custom PL/SQL triggers, procedures, and sequences handling automated grade tracking and audit logs.
-  - Containerized deployment using Docker Compose.
-* **Stack:** Java 17, Spring Boot, React, Oracle DB (PL/SQL), Maven, Docker Compose.
-
 ### [`semester-3/intro-into-ai`](semester-3/intro-into-ai) — Artificial Intelligence from Scratch
 * **Course:** Introduction to Artificial Intelligence (WSI)
 * **Summary:** 7 core AI/ML algorithms implemented without high-level ML libraries.
@@ -123,9 +112,9 @@ Spans four semesters showing progression from low-level systems programming (Ass
 
 ## Technical Skills Matrix
 
-* **Languages:** C, C++ (17/20), Python, Java, x86/x86-64 Assembly (NASM), JavaScript, SQL, Bash
-* **Full-Stack & Web:** React, Spring Boot, Flask, Vite, RESTful APIs, Docker
-* **Databases:** PostgreSQL, Oracle Database, PL/SQL, PL/pgSQL, Schema Design (ER/Relational)
+* **Languages:** C, C++ (17/20), Python, x86/x86-64 Assembly (NASM), JavaScript, SQL, Bash
+* **Full-Stack & Web:** React, Flask, Vite, RESTful APIs, Docker
+* **Databases:** PostgreSQL, PL/SQL, PL/pgSQL, Schema Design (ER/Relational)
 * **Systems & Low-Level:** POSIX Threads, Semaphores, Shared Memory (`mmap`), VFS, CMake, Make, GCC
 * **AI & Data Science:** NumPy, Pandas, Gymnasium, Scikit-learn, Matplotlib, Custom ML Models
 * **Testing & Tools:** Google Test (GTest), Selenium WebDriver, `unittest`, Git, Linux
