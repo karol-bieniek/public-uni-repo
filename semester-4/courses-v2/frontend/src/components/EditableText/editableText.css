@@ -1,0 +1,98 @@
+.editable-display {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: background 0.2s;
+  flex: 1; /* Ensures it fills the space in the header */
+}
+
+.editable-display:hover {
+  background: #f1f5f9;
+}
+
+.edit-icon {
+  font-size: 0.8rem;
+  color: #94a3b8;
+  opacity: 0;
+}
+
+.editable-display:hover .edit-icon {
+  opacity: 1;
+}
+
+/* Updated to match your CreateCourse layout */
+.inline-edit-wrapper {
+  display: flex;
+  align-items: center; /* Vertically center buttons with input */
+  gap: 8px;            /* Matches your gap-2 */
+  width: 100%;
+  flex: 1;             /* Matches flex-1 */
+}
+
+.edit-input-field {
+  flex: 1;             /* The input takes all available space */
+  padding: 6px 10px;
+  border: 2px solid #3b82f6;
+  border-radius: 6px;
+  outline: none;
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: inherit; /* Inherits bold from the header if needed */
+}
+
+.edit-controls {
+  display: flex;
+  gap: 4px;            /* Tight gap for Save/Cancel buttons */
+}
+
+.btn-confirm-blue {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.btn-ghost {
+  background: #f1f5f9;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  color: #64748b;
+  cursor: pointer;
+}
+
+.btn-save-small:hover { background: #16a34a; }
+.btn-cancel-small:hover { background: #e2e8f0; }
+
+
+/* Update this block in your editableText.css */
+.inline-edit-wrapper {
+  display: flex;
+  flex-direction: row; /* This forces buttons to be NEXT to the input */
+  align-items: center; /* Vertically centers the buttons with the text */
+  gap: 8px;            /* Same as gap-2 */
+  width: 100%;
+}
+
+.edit-input-field {
+  flex: 1;             /* This allows the input to grow and fill space */
+  min-width: 0;        /* Prevents the input from overflowing the row */
+  padding: 6px 10px;
+  border: 2px solid #3b82f6;
+  border-radius: 4px;
+  outline: none;
+  font-family: inherit;
+  font-size: inherit;
+}
+
+.edit-controls {
+  display: flex;
+  flex-direction: row; /* Keeps buttons side-by-side */
+  gap: 4px;
+  flex-shrink: 0;      /* Prevents the buttons from getting squished */
+}

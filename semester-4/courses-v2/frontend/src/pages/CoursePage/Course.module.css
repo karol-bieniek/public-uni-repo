@@ -1,0 +1,15 @@
+.lessonsSidebar {
+    height: 100vh;
+    width: 300px;
+    flex-shrink: 0;
+    display: flex;
+}
+
+.container {
+    display: flex;
+}
+
+.content {
+    flex: 1;
+    padding: 20px;
+}

@@ -1,0 +1,26 @@
+# Environment variables & secrets
+.env
+*.env
+!.env-example
+!.env.example
+*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Compiled binaries & runtime artifacts
+semester-3/operating-systems/semafory/KAROLBIENIEK_MONITORY
+semester-3/operating-systems/system_plików/fs
+semester-3/operating-systems/system_plików/virtual_disk
+
+# Runtime user uploads
+semester-3/online-courses/pap/uploads/files/*
+!semester-3/online-courses/pap/uploads/files/.gitkeep
+semester-3/online-courses/pap/uploads/images/*
+!semester-3/online-courses/pap/uploads/images/.gitkeep
+semester-4/courses-v2/backend/app/static/uploads/*
+!semester-4/courses-v2/backend/app/static/uploads/.gitkeep

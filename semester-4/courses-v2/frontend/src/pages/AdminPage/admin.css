@@ -1,0 +1,825 @@
+/* Container & Layout */
+.admin-container {
+  min-height: 100vh;
+  background-color: #f3f4f6;
+  padding: 2rem;
+  font-family: sans-serif;
+}
+
+.admin-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 2rem;
+  flex-direction: row; /* Forces side-by-side */
+  align-items: flex-start;
+}
+
+/* Header */
+.admin-header {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+/* Columns */
+.column {
+  flex: 1; /* Makes both columns equal width */
+  background: white;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+/* Toggle Switch */
+.toggle-bar {
+  display: flex;
+  background: #f3f4f6;
+  padding: 0.25rem;
+  border-radius: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.toggle-btn {
+  flex: 1;
+  padding: 0.75rem;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-weight: bold;
+  color: #6b7280;
+  border-radius: 0.4rem;
+}
+
+.toggle-btn.active {
+  background: white;
+  color: #2563eb;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+/* Search Bars */
+.search-group {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.search-input {
+  flex: 1;
+  padding: 0.75rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  outline: none;
+  width: 100%;
+}
+
+.search-input:focus {
+  border-color: #2563eb;
+}
+
+/* Item Cards */
+.item-card {
+  border: 1px solid #f3f4f6;
+  padding: 1rem;
+  border-radius: 0.75rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+  transition: background 0.2s;
+  width: 100%;
+}
+
+.item-card:hover {
+  background: #f9fafb;
+}
+
+/* Buttons */
+.btn-primary {
+  background: #2563eb;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-logout {
+  background: #ef4444;
+  color: white;
+  padding: 0.5rem 1.5rem;
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-ghost {
+  background: none;
+  border: none;
+  color: #6b7280;
+  font-size: 0.8rem;
+  cursor: pointer;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.selected-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-bottom: 10px;
+}
+
+.tag {
+  background: #2563eb;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.subject-scroll-list {
+  max-height: 120px;
+  overflow-y: auto;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.tag-option {
+  background: #f3f4f6;
+  border: 1px solid #d1d5db;
+  padding: 5px 12px;
+  border-radius: 15px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.tag-option.selected {
+  background: #dbeafe;
+  border-color: #2563eb;
+  color: #2563eb;
+}
+
+.btn-create-sub {
+  color: #2563eb;
+  font-weight: bold;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.mini-tag {
+  background: #e5e7eb;
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  margin-right: 4px;
+}
+
+
+/* --- Modal Overlay & Container --- */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(5px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  padding: 20px;
+}
+
+.modal-content {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  max-height: 90vh; /* Prevents overflow on smaller screens */
+  overflow: hidden;
+}
+
+.modal-content h2 {
+  margin: 0;
+  padding: 20px 24px;
+  border-bottom: 1px solid #eee;
+  font-size: 1.5rem;
+  color: #333;
+}
+
+/* --- Form Group & Standard Inputs --- */
+.form-group {
+  padding: 24px;
+  overflow-y: auto; /* Allows scrolling if content is long */
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Specific styling for the inputs inside the modal */
+.form-group > .search-input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+  box-sizing: border-box; /* Ensures padding doesn't break width */
+  transition: border-color 0.2s;
+}
+
+.form-group > .search-input:focus {
+  outline: none;
+  border-color: #007bff;
+  border-width: 2px;
+}
+
+/* Textarea specific sizing */
+.form-group textarea.search-input {
+  min-height: 100px;
+  resize: vertical;
+  font-family: inherit;
+}
+
+/* Select dropdown specific styling */
+.form-group select.search-input {
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 16px;
+  padding-right: 40px;
+}
+
+/* --- Modal Footer --- */
+.modal-footer {
+  padding: 16px 24px;
+  background: #f9f9f9;
+  border-top: 1px solid #eee;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.modal-footer .btn-primary {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.modal-footer .btn-ghost {
+  background: white;
+  border: 1px solid #ddd;
+  color: #666;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.modal-footer button:hover {
+  filter: brightness(0.9);
+}
+
+/* --- Subject Selector Placeholder --- */
+/* Note: These are left empty/basic so they don't overwrite your existing logic */
+.subject-selector {
+  margin-top: 10px;
+  border-top: 1px solid #f0f0f0;
+  padding-top: 15px;
+}
+
+.subject-selector label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #444;
+}
+.item-actions {
+  display: flex;
+  flex-direction: row;
+  gap:0.5rem;
+}
+
+
+/* Application specific styles */
+.application-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 4px solid #f59e0b; /* Amber color for pending */
+}
+
+.app-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.app-info small {
+    color: #6b7280;
+    font-size: 0.8rem;
+}
+
+.app-type-tag {
+    background: #e0f2fe;
+    color: #0369a1;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    width: fit-content;
+    text-transform: uppercase;
+}
+
+/* Button hover effects */
+.btn-primary:hover {
+    filter: brightness(0.9);
+}
+
+.btn-ghost:hover {
+    background: #f3f4f6;
+}
+
+/* Modal tweaks */
+.modal-footer {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    justify-content: flex-end;
+}
+
+
+/* Tooltip Container */
+.user-tooltip-container {
+    position: relative;
+    display: inline-block;
+    cursor: help;
+}
+
+.hover-username {
+    color: #2563eb;
+    text-decoration: underline dotted;
+}
+
+/* Tooltip Box */
+.tooltip-content {
+    visibility: hidden;
+    width: 220px;
+    background-color: #ffffff;
+    color: #1f2937;
+    text-align: left;
+    border-radius: 8px;
+    padding: 12px;
+    position: absolute;
+    z-index: 10;
+    bottom: 125%; /* Position above the text */
+    left: 0;
+    margin-left: 0;
+    opacity: 0;
+    transition: opacity 0.3s;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e5e7eb;
+}
+
+/* Tooltip Arrow */
+.tooltip-content::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: 20px;
+    border-width: 5px;
+    border-style: solid;
+    border-color: #ffffff transparent transparent transparent;
+}
+
+/* Show on Hover */
+.user-tooltip-container:hover .tooltip-content {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* Info inside Tooltip */
+.tooltip-content img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-bottom: 8px;
+    object-fit: cover;
+}
+
+.tooltip-content p {
+    margin: 4px 0;
+    font-size: 0.85rem;
+    line-height: 1.2;
+}
+
+/* Container for the hover logic */
+.user-tooltip-container {
+    position: relative;
+    display: inline-block;
+}
+
+.hover-username {
+    color: #3b82f6;
+    cursor: pointer;
+    border-bottom: 1px dashed #3b82f6;
+}
+
+/* Tooltip Base Box */
+.tooltip-content {
+    visibility: hidden;
+    width: 260px; /* Increased width slightly for better flow */
+    
+    /* THE FIXES: */
+    height: max-content; /* Let the content determine the height */
+    min-height: fit-content; /* Ensure it wraps everything */
+    overflow: visible; /* Prevent any accidental clipping */
+    display: block; /* Content inside should follow block layout */
+    
+    /* The rest of your styles */
+    background-color: #ffffff;
+    color: #1f2937;
+    border-radius: 8px;
+    padding: 16px; /* Added slightly more padding for room */
+    position: absolute;
+    z-index: 1000; /* Increased Z-index significantly to be safe */
+    opacity: 0;
+    transition: opacity 0.2s, transform 0.2s;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2); /* Enhanced shadow */
+    border: 1px solid #e5e7eb;
+}
+/* POSITION BELOW THE TEXT */
+.tooltip-below {
+    top: 130%; /* Pushes it below the username */
+    left: 50%;
+    transform: translateX(-50%) translateY(-10px);
+}
+
+/* Arrow pointing UP */
+.tooltip-below::after {
+    content: "";
+    position: absolute;
+    top: 0; /* Arrow at the top of the box */
+    left: 50%;
+    margin-left: -8px;
+    border-width: 8px;
+    border-style: solid;
+    border-color: transparent transparent #ffffff transparent;
+}
+
+/* Show on Hover */
+.user-tooltip-container:hover .tooltip-content {
+    visibility: visible;
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
+
+/* Tooltip Interior Styling */
+.tooltip-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+.tooltip-avatar {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    background: #f3f4f6;
+}
+
+.tooltip-name {
+    font-weight: bold;
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+.tooltip-role {
+    font-size: 0.75rem;
+    color: #6b7280;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+.tooltip-content hr {
+    margin: 8px 0;
+    border: 0;
+    border-top: 1px solid #f3f4f6;
+}
+
+.tooltip-content p {
+    font-size: 0.85rem;
+    margin: 4px 0;
+}
+
+.account-management-modal {
+  display: flex;
+  flex-direction: row;
+  width: 650px !important;
+  max-width: 95vw;
+  padding: 0 !important;
+  overflow: hidden;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+/* Left Panel */
+.modal-info-section {
+  flex: 1.2;
+  background-color: #f8fafc;
+  padding: 2.5rem;
+  border-right: 1px solid #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.modal-profile-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1rem;
+  border: 4px solid white;
+  box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+}
+
+.info-details h3 {
+  margin: 0.5rem 0;
+  font-size: 1.5rem;
+  color: #1e293b;
+}
+
+.role-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  background: #e2e8f0;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #475569;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+}
+
+.info-details p {
+  font-size: 0.9rem;
+  color: #64748b;
+  margin: 8px 0;
+  text-align: left;
+}
+
+/* Right Panel */
+.modal-action-section {
+  flex: 1;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  justify-content: center;
+}
+
+.btn-action-primary {
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-action-primary:hover {
+  background-color: #2563eb;
+}
+
+.btn-action-ghost {
+  background: white;
+  color: #334155;
+  border: 1px solid #d1d5db;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  text-align: center;
+}
+
+.btn-action-ghost:hover {
+  background: #f1f5f9;
+  border-color: #94a3b8;
+}
+
+.role-management {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed #e2e8f0;
+}
+
+.btn-cancel {
+  margin-top: 10px;
+  background: none;
+  border: none;
+  color: #94a3b8;
+  cursor: pointer;
+  font-size: 0.9rem;
+  text-decoration: underline;
+}
+
+.btn-cancel:hover {
+  color: #ef4444;
+}
+
+/* Container for the imported component inside the modal */
+.enroll-view-container {
+  width: 100%;
+  max-height: 80vh;
+  overflow-y: auto;
+  padding: 20px;
+  background: white;
+}
+
+/* Back button styling */
+.btn-back {
+  background: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  padding: 5px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #475569;
+}
+
+.btn-back:hover {
+  background: #e2e8f0;
+}
+
+/* Ensure the modal expands if needed when showing courses */
+.account-management-modal {
+  transition: all 0.3s ease;
+  min-height: 400px;
+}
+/* Base style for Info View */
+.account-management-modal {
+  display: flex;
+  flex-direction: row;
+  width: 650px !important; /* Fixed width for profile info */
+  max-width: 95vw;
+  height: 450px; /* Snug base height for profile view */
+  padding: 0 !important;
+  overflow: hidden;
+  border-radius: 12px;
+  background: white;
+  transition: width 0.3s ease, height 0.3s ease; /* Smooth view expansion transition */
+}
+
+/* Dynamic modifier when enrolling mode activates */
+.account-management-modal.enrolling-mode {
+  width: 900px !important; /* Expands wider to give room for course listings */
+  height: 80vh; /* Expands to most of the viewport height */
+}
+
+/* Container wrapper setup */
+.enroll-view-container {
+  width: 100% !important;
+  height: 100% !important;
+  display: flex !important;
+  flex-direction: column !important;
+  position: relative !important;
+  box-sizing: border-box !important;
+  padding-top: 40px; /* Gives structural headroom for the close button */
+}
+
+/* Float Back Button placement */
+.btn-back {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  z-index: 999;
+  background: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #475569;
+}
+
+.btn-back:hover {
+  background: #e2e8f0;
+}
+
+/* ==========================================================================
+   FORCE INNER MODULE OVERRIDES (Sticky Search + Scroll Grid)
+   ========================================================================== */
+
+/* 1. Smash original full-screen modal backgrounds from the inner component */
+.enroll-view-container > div[class*="modal"] {
+  background: transparent !important;
+  box-shadow: none !important;
+  position: static !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  display: flex !important;
+  flex-direction: column !important;
+  padding: 1.5rem !important;
+  box-sizing: border-box !important;
+}
+
+/* 2. Anchor layout wrapper */
+.enroll-view-container div[class*="modalBody"] {
+  display: flex !important;
+  flex-direction: column !important;
+  flex: 1 !important;
+  overflow: hidden !important; /* Locks structural layout breakages */
+}
+
+/* 3. Keep filters sticky on top */
+.enroll-view-container div[class*="modalBody"] > :first-child {
+  flex-shrink: 0 !important;
+  margin-bottom: 1.5rem !important;
+}
+
+/* 4. Force course list section below filter to take all remaining height and scroll */
+.enroll-view-container div[class*="avaliableCourses"] {
+  flex: 1 !important;
+  overflow-y: auto !important; /* Activates scrollbars */
+  max-height: calc(100% - 80px) !important;
+  padding-right: 8px;
+}
+
+/* When two panels exist (Admin view mode) */
+.admin-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+/* Fallback override applied when the single-column-layout flag is added for Editors */
+.admin-content.single-column-layout {
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.admin-content.single-column-layout .column {
+  width: 100%;
+  max-width: 800px; /* Centers the list nicely instead of blowing it up full screen */
+  margin: 0 auto;
+}
+
+.course-list-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+}
+
+.course-main-details {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.course-stats-bar span {
+  background: #f1f5f9;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 500;
+}
+
+/* Optional styling for the Difficulty badges */
+.diff-tag.easy { color: #16a34a; }
+.diff-tag.medium { color: #d97706; }
+.diff-tag.hard { color: #dc2626; }

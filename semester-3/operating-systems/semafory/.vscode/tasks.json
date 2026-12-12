@@ -1,0 +1,24 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "C/C++: g++ build active file",
+            "type": "shell",
+            "command": "/usr/bin/g++", // Ścieżka do Twojego kompilatora
+            "args": [
+                "-g", // <-- Dodaje informacje debugowania (KLUCZOWE)
+                "${file}",
+                "-o",
+                "${fileDirname}/${fileBasenameNoExtension}"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "detail": "Kompilacja i generowanie symboli debugowania"
+        }
+    ]
+}

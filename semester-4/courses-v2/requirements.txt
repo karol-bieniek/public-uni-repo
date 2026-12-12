@@ -1,0 +1,9 @@
+flask
+dotenv
+psycopg2
+flask-sqlalchemy
+
+# sudo apt install libpq-dev python3-dev
+
+
+# npm install react-icons

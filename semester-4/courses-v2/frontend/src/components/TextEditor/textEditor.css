@@ -1,0 +1,56 @@
+/* Markdown Preview Styling */
+.md-preview-wrapper {
+  position: relative;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 20px;
+  cursor: pointer;
+  transition: border-color 0.2s;
+  min-height: 60px;
+}
+
+.md-preview-wrapper:hover {
+  border-color: #3b82f6;
+}
+
+.md-preview-content {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #1e293b;
+}
+
+/* Markdown Tags inside preview */
+.md-preview-content h1 { font-size: 1.5rem; border-bottom: 1px solid #eee; }
+.md-preview-content h2 { font-size: 1.25rem; }
+.md-preview-content code { background: #f1f5f9; padding: 2px 4px; border-radius: 4px; }
+
+.edit-overlay-hint {
+  position: absolute;
+  top: 5px;
+  right: 10px;
+  font-size: 0.7rem;
+  color: #3b82f6;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.md-preview-wrapper:hover .edit-overlay-hint {
+  opacity: 1;
+}
+
+/* Markdown Editor Styling */
+.md-editor-container {
+  width: 100%;
+}
+
+.md-textarea {
+  width: 100%;
+  min-height: 150px;
+  padding: 15px;
+  border: 2px solid #3b82f6;
+  border-radius: 8px;
+  font-family: 'Courier New', Courier, monospace; /* Monospace for easier MD editing */
+  font-size: 0.95rem;
+  resize: vertical;
+}

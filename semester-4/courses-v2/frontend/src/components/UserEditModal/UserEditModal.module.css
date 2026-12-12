@@ -1,0 +1,211 @@
+.window {
+    background-color: var(--bg-secondary);
+    padding: var(--spacing-xl);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-lg);
+    border: 3px solid var(--accent-color);
+    width: 100%;
+    max-width: 500px;
+    margin: 2rem auto;
+}
+
+.window h3 {
+    margin-bottom: var(--spacing-md);
+    color: var(--text-primary);
+}
+
+.window hr {
+    border: 0;
+    border-top: 1px solid #e2e8f0;
+    margin-bottom: var(--spacing-lg);
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+    position: relative;
+}
+
+.field label {
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    color: var(--text-secondary);
+}
+
+.field input {
+    padding: 0.75rem var(--spacing-md);
+    font-size: var(--font-size-base);
+    border: 1px solid #d1d5db;
+    border-radius: var(--radius-sm);
+    background-color: var(--bg-primary);
+    transition: all 0.2s ease;
+    outline: none;
+}
+
+.field input:focus {
+    border-color: var(--brand-color);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+    background-color: var(--bg-secondary);
+}
+
+
+.inputError {
+    border-color: #ef4444 !important;
+    background-color: #fef2f2 !important;
+    animation: shake 0.4s ease-in-out;
+}
+
+.inputError:focus {
+    box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.15) !important;
+    background-color: #fef2f2 !important;
+}
+
+.errorMessage {
+    color: #ef4444;
+    font-size: var(--font-size-sm);
+    font-weight: 500;
+    margin-top: 4px;
+    display: block;
+    animation: fadeIn 0.3s ease-out;
+}
+
+
+.passwordSection {
+    border: 1px solid #e2e8f0;
+    border-radius: var(--radius-md);
+    padding: var(--spacing-md) var(--spacing-lg) var(--spacing-lg);
+    margin: var(--spacing-md) 0;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.passwordSection legend {
+    padding: 0 var(--spacing-sm);
+    font-size: var(--font-size-sm);
+    font-weight: 700;
+    color: var(--brand-color);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+
+.updateStatus {
+    padding: var(--spacing-sm) var(--spacing-md);
+    border-radius: var(--radius-sm);
+    font-size: var(--font-size-sm);
+    font-weight: 500;
+    margin: var(--spacing-sm) 0;
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    animation: slideIn 0.3s ease-out;
+}
+
+.updateStatus p {
+    margin: 0;
+}
+
+.statusSuccess {
+    background-color: rgba(16, 185, 129, 0.08);
+    color: var(--success-color);
+    border: 1px solid rgba(16, 185, 129, 0.2);
+}
+
+.statusSuccess::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--success-color);
+    border-radius: 50%;
+}
+
+.statusError {
+    background-color: rgba(239, 68, 68, 0.08);
+    color: var(--error-color);
+    border: 1px solid rgba(239, 68, 68, 0.2);
+}
+
+.statusError::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--error-color);
+    border-radius: 50%;
+}
+
+.statusLoading {
+    background-color: rgba(37, 99, 235, 0.08);
+    color: var(--brand-color);
+    border: 1px solid rgba(37, 99, 235, 0.2);
+}
+
+.statusLoading::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--brand-color);
+    border-radius: 50%;
+    animation: pulse 1.5s infinite ease-in-out;
+}
+
+
+
+
+
+
+
+.buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: var(--spacing-md);
+    margin-top: var(--spacing-lg);
+}
+
+
+
+
+
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-6px); }
+    50% { transform: translateX(6px); }
+    75% { transform: translateX(-3px); }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-4px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(0.8); opacity: 0.5; }
+    50% { transform: scale(1.2); opacity: 1; }
+}

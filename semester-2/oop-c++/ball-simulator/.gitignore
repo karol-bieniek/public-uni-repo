@@ -1,0 +1,7 @@
+/build
+exporter
+/assets
+/__pycache__
+/python/__pycache__
+.cache
+/venv

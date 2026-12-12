@@ -1,0 +1,87 @@
+.courseHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: var(--spacing-sm);
+    gap: var(--spacing-sm);
+}
+
+.courseHeader h3 {
+    margin: 0;
+    font-size: var(--font-size-lg);
+}
+
+
+.difficulty {
+    background-color: var(--bg-primary);
+    color: var(--brand-color);
+    padding: var(--spacing-xs) var(--spacing-sm);
+    border-radius: var(--radius-sm);
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+
+
+
+.courseDesc {
+    color: var(--text-secondary);
+    font-size: var(--font-size-sm);
+    margin-bottom: var(--spacing-lg);
+    flex-grow: 1;
+}
+
+
+.courseFooter {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: var(--spacing-md);
+    border-top: 1px solid var(--bg-primary);
+}
+
+.rating {
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.buttons {
+    display: flex;
+    gap: var(--spacing-sm);
+}
+
+.submitRating {
+    font-size: var(--font-size-sm);
+    text-align: center;
+    align-items: center;
+    display: flex;
+}
+
+.submitRating ul {
+    align-items: center;
+    size: 100%;
+    text-align: center;
+    margin-left: 0.5rem;
+    margin-right: 0.5rem;
+}
+
+.submitRating li {
+    text-align: center;
+    cursor: pointer;
+}
+
+
+.ratingStar {
+    display: inline;
+    color: #f1c80f;
+    font-size: var(--font-size-xl);
+    font-weight: bold;
+}
+
+.ratingContainer {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    margin-right: 0.5rem;
+}

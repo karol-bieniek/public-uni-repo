@@ -1,0 +1,21 @@
+.statsTile {
+    display: flex;
+    flex-direction: row; 
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.largeText {
+    font-size: var(--font-size-lg);
+    color: var(--text-primary);
+    text-align: center;
+    font-weight: bold;
+}
+
+.bigCounter {
+    font-size: var(--font-size-xl);
+    color: var(--brand-color);
+    font-weight: bolder;
+    text-align: center;
+}

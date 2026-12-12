@@ -1,0 +1,130 @@
+/* =========================================
+   1. ZMIENNE GLOBALNE
+   ========================================= */
+:root {
+  --bg-primary: #f8fafc;       /* Bardzo jasny szary/niebieski pod tło strony */
+  --bg-secondary: #ffffff;     /* Biały pod karty i panele */
+  --text-primary: #0f172a;     /* Ciemny granatowy dla nagłówków */
+  --text-secondary: #64748b;   /* Stonowany szary dla opisów */
+
+  --brand-color: #2563eb;
+  --brand-color-hover: #1d4ed8;
+  --accent-color: #8b5cf6;
+  --accent-color-hover: #5c38b0;
+  --success-color: #10b981;
+  --error-color: #ef4444;
+
+  /* Typografia */
+  --font-main: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-size-base: 16px;
+  --font-size-sm: 0.875rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.5rem;
+
+  /* Odstępy i zaokrąglenia */
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  /* Cienie (Elevation) */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+/* =========================================
+   2. RESET CSS
+   ========================================= */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* =========================================
+   3. BAZOWE STYLE ELEMENTÓW
+   ========================================= */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-main);
+  font-size: var(--font-size-base);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
+}
+
+/* Nagłówki */
+h1, h2, h3, h4 {
+  color: var(--text-primary);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+h1 { font-size: 2.25rem; }
+h2 { font-size: 1.85rem; }
+h3 { font-size: 1.5rem; }
+
+/* Linki */
+a {
+  color: var(--brand-color);
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+a:hover {
+  color: var(--brand-color-hover);
+}
+
+/* Przyciski (Globalne klasy pomocnicze) */
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  background: none;
+  transition: all 0.2s ease;
+}
+
+/* Listy */
+ul, ol {
+  list-style: none;
+}
+
+/* Obrazki */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* =========================================
+   4. UTILS / POMOCNICZE
+   ========================================= */
+
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}

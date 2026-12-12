@@ -1,0 +1,591 @@
+/* RESET & BASE */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Inter', sans-serif; background-color: #f3f4f6; }
+
+.course-builder-wrapper {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100vw;
+}
+
+/* TOP NAVBAR */
+.top-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: #fff;
+  border-bottom: 1px solid #e5e7eb;
+  gap: 2rem; /* Spacing between the three main sections */
+}
+
+/* SUBJECT STYLES */
+.subject-pill {
+  background: #eff6ff;
+  color: #2563eb;
+  padding: 2px 10px;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.edit-tag {
+  background: #f3f4f6;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.edit-tag button {
+  color: #ef4444;
+  font-weight: bold;
+}
+
+/* LINK STYLE */
+.edit-link {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #9ca3af;
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-top: 4px;
+}
+
+.edit-link:hover {
+  color: #2563eb;
+  text-decoration: underline;
+}
+
+/* DESC STYLE */
+.desc-text {
+  font-size: 0.85rem;
+  color: #4b5563;
+  max-width: 300px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.desc-textarea {
+  width: 100%;
+  min-width: 250px;
+  height: 60px;
+  font-size: 0.8rem;
+  padding: 5px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+}
+
+.nav-section-left h1 { font-size: 1.25rem; font-weight: 700; color: #111827; }
+.nav-section-center { color: #6b7280; font-size: 0.875rem; }
+.nav-section-right { display: flex; gap: 12px; }
+
+/* LAYOUT BODY */
+.main-layout {
+  display: flex;
+  flex: 1;
+  overflow: hidden; /* This keeps the sidebar and navbar fixed */
+}
+
+/* SIDEBAR */
+.lesson-sidebar {
+  width: 280px;
+  background: #f9fafb;
+  border-right: 1px solid #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.sidebar-header h2 {
+  font-size: 0.75rem;
+  color: #9ca3af;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 16px;
+}
+
+.lesson-nav-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 12px;
+  background: white;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  border: 1px solid #e5e7eb;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+}
+
+.lesson-nav-item:hover { border-color: #3b82f6; box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
+
+/* CANVAS (Main Content) */
+.builder-canvas {
+  flex: 1;
+  padding: 40px;
+  overflow-y: auto;
+  background-color: #f3f4f6;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.lesson-editor-card {
+  width: 100%;
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+}
+
+.lesson-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.lesson-badge {
+  background: #2563eb;
+  color: white;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.lesson-name-input {
+  font-size: 1.25rem;
+  font-weight: 700;
+  border: none;
+  outline: none;
+  width: 100%;
+}
+
+/* COMPONENTS */
+.component-actions {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.component-actions button {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.component-actions button:hover { background: #eff6ff; border-color: #3b82f6; color: #3b82f6; }
+
+.component-item {
+  display: flex;
+  justify-content: space-between;
+  background: #f8fafc;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px dashed #cbd5e1;
+  margin-bottom: 8px;
+}
+
+/* MODAL / POPUP */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: white;
+  padding: 32px;
+  border-radius: 16px;
+  width: 400px;
+  box-shadow: 0 20px 25px -5px rgba(0,0,0,0.2);
+}
+
+.modal-input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  margin: 16px 0;
+  font-size: 1rem;
+}
+
+/* BUTTON STYLES */
+.btn-save { background: #2563eb; color: white; border: none; padding: 8px 16px; border-radius: 8px; cursor: pointer; font-weight: 600; }
+.btn-delete { color: #dc2626; background: #fef2f2; border: 1px solid #fee2e2; padding: 8px 16px; border-radius: 8px; cursor: pointer; }
+.back { background: transparent; border: none; color: #6b7280; cursor: pointer; font-weight: 500; }
+.add-lesson-dashed {
+  width: 100%;
+  padding: 12px;
+  border: 2px dashed #d1d5db;
+  background: transparent;
+  color: #9ca3af;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+.add-lesson-dashed:hover { border-color: #3b82f6; color: #3b82f6; }
+
+/* Add these to createCoures.css */
+
+.nav-section-subjects {
+  position: relative;
+  min-width: 200px;
+  max-width: 400px;
+}
+
+.subject-display-zone {
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+
+.subject-display-zone:hover {
+  background: #f9fafb;
+}
+
+.pills-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.edit-hint {
+  font-size: 9px;
+  color: #3b82f6;
+  text-transform: uppercase;
+  font-weight: bold;
+  display: block;
+  margin-top: 2px;
+  opacity: 0;
+}
+
+.subject-display-zone:hover .edit-hint {
+  opacity: 1;
+}
+
+/* POPOVER STYLES */
+.subject-popover-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: white;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  padding: 12px;
+  border-radius: 12px;
+  z-index: 100;
+  width: 320px;
+}
+
+.active-tags-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-bottom: 10px;
+}
+
+.subject-dropdown-list {
+  max-height: 150px;
+  overflow-y: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+  border-top: 1px solid #f3f4f6;
+  padding-top: 10px;
+}
+
+.search-input-small {
+  width: 100%;
+  padding: 6px 10px;
+  font-size: 13px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+}
+
+.btn-done {
+  width: 100%;
+  margin-top: 12px;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 6px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+
+.flex {
+  display: flex;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.justify-end {
+  justify-content: flex-end;
+}
+
+/* Spacing (Gaps) */
+.gap-1 {
+  gap: 0.25rem; /* 4px */
+}
+
+.gap-2 {
+  gap: 0.5rem; /* 8px */
+}
+
+.gap-4 {
+  gap: 1rem; /* 16px */
+}
+
+/* Text Utilities */
+.truncate {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 180px; /* Limits sidebar text from breaking the width */
+}
+
+.text-xs {
+  font-size: 0.75rem;
+}
+
+.text-sm {
+  font-size: 0.875rem;
+}
+
+.font-bold {
+  font-weight: 700;
+}
+
+.uppercase {
+  text-transform: uppercase;
+}
+
+.tracking-widest {
+  letter-spacing: 0.1em;
+}
+
+/* Colors */
+.text-gray-400 {
+  color: #9ca3af;
+}
+
+.text-red-400 {
+  color: #f87171;
+}
+
+.text-red-500 {
+  color: #ef4444;
+}
+
+/* Description Display Zone */
+.desc-display-zone {
+  position: relative;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 6px;
+  max-width: 250px;
+}
+
+.desc-text-preview {
+  font-size: 0.85rem;
+  color: #64748b;
+  margin: 0;
+}
+
+/* THE HOVER POPUP (Matches Subject Popover) */
+.description-hover-popover {
+  visibility: hidden;
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 320px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  padding: 15px;
+  border-radius: 12px;
+  z-index: 999;
+  opacity: 0;
+  transition: opacity 0.2s, visibility 0.2s;
+  pointer-events: none; /* Prevents flickering */
+}
+
+.description-hover-popover p {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: #334155;
+  margin-top: 8px;
+}
+
+.tooltip-trigger:hover .description-hover-popover {
+  visibility: visible;
+  opacity: 1;
+}
+
+.click-hint {
+  display: block;
+  font-size: 0.7rem;
+  color: #3b82f6;
+  margin-top: 10px;
+  text-align: right;
+  font-weight: bold;
+}
+
+/* Editing Popover (When clicked) */
+.desc-popover-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: white;
+  border: 1px solid #cbd5e1;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  width: 400px;
+}
+
+.desc-textarea-large {
+  width: 100%;
+  height: 120px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 10px;
+  font-family: inherit;
+}
+
+/* Button Styles */
+.btn-confirm-blue {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-confirm-small {
+  background: #10b981;
+  color: white;
+  border: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-cancel-small {
+  background: #ef4444;
+  color: white;
+  border: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+
+/* Anchoring the description section */
+.nav-section-center-desc {
+  position: relative; /* CRITICAL: This keeps the popup from flying to the corner */
+  flex: 1;
+  max-width: 350px;
+  display: flex;
+  justify-content: center;
+}
+
+.desc-popover-container {
+  position: absolute;
+  top: 100%; /* Appears directly below the nav item */
+  left: 50%;
+  transform: translateX(-50%);
+  background: white;
+  border: 1px solid #cbd5e1;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  width: 400px;
+  margin-top: 10px;
+}
+
+/* Lesson Name Styling in Right Panel */
+.lesson-name-display {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin: 0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  flex: 1;
+}
+
+.lesson-name-input.editing {
+  font-size: 1.25rem;
+  font-weight: 600;
+  border: 2px solid #3b82f6;
+  border-radius: 6px;
+  padding: 4px 8px;
+  width: 100%;
+  outline: none;
+}
+
+/* Button for removing lesson */
+.btn-delete-text {
+  background: none;
+  border: none;
+  color: #ef4444;
+  font-size: 0.8rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.btn-delete-text:hover {
+  text-decoration: underline;
+}
+
+/* The Ghost/Cancel button */
+.btn-ghost {
+  background: #f1f5f9;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  color: #64748b;
+  cursor: pointer;
+}
+
+.btn-ghost:hover {
+  background: #e2e8f0;
+}

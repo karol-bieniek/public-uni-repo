@@ -1,0 +1,688 @@
+{
+    "Monday": {
+        "0": {
+            "private": 5,
+            "school": 10
+        },
+        "1": {
+            "private": 5,
+            "school": 10
+        },
+        "2": {
+            "private": 5,
+            "school": 10
+        },
+        "3": {
+            "private": 5,
+            "school": 10
+        },
+        "4": {
+            "private": 5,
+            "school": 10
+        },
+        "5": {
+            "private": 5,
+            "school": 10
+        },
+        "6": {
+            "private": 6,
+            "school": 12
+        },
+        "7": {
+            "private": 6,
+            "school": 12
+        },
+        "8": {
+            "private": 15,
+            "school": 30
+        },
+        "9": {
+            "private": 10,
+            "school": 30
+        },
+        "10": {
+            "private": 10,
+            "school": 25
+        },
+        "11": {
+            "private": 5,
+            "school": 25
+        },
+        "12": {
+            "private": 5,
+            "school": 20
+        },
+        "13": {
+            "private": 5,
+            "school": 15
+        },
+        "14": {
+            "private": 5,
+            "school": 15
+        },
+        "15": {
+            "private": 6,
+            "school": 20
+        },
+        "16": {
+            "private": 7,
+            "school": 25
+        },
+        "17": {
+            "private": 8,
+            "school": 30
+        },
+        "18": {
+            "private": 10,
+            "school": 35
+        },
+        "19": {
+            "private": 12,
+            "school": 40
+        },
+        "20": {
+            "private": 10,
+            "school": 35
+        },
+        "21": {
+            "private": 8,
+            "school": 30
+        },
+        "22": {
+            "private": 6,
+            "school": 25
+        },
+        "23": {
+            "private": 5,
+            "school": 20
+        }
+    },
+    "Tuesday": {
+        "0": {
+            "private": 4,
+            "school": 8
+        },
+        "1": {
+            "private": 4,
+            "school": 8
+        },
+        "2": {
+            "private": 4,
+            "school": 8
+        },
+        "3": {
+            "private": 4,
+            "school": 8
+        },
+        "4": {
+            "private": 4,
+            "school": 8
+        },
+        "5": {
+            "private": 4,
+            "school": 8
+        },
+        "6": {
+            "private": 5,
+            "school": 10
+        },
+        "7": {
+            "private": 5,
+            "school": 10
+        },
+        "8": {
+            "private": 15,
+            "school": 28
+        },
+        "9": {
+            "private": 12,
+            "school": 28
+        },
+        "10": {
+            "private": 10,
+            "school": 24
+        },
+        "11": {
+            "private": 8,
+            "school": 24
+        },
+        "12": {
+            "private": 7,
+            "school": 22
+        },
+        "13": {
+            "private": 6,
+            "school": 18
+        },
+        "14": {
+            "private": 6,
+            "school": 18
+        },
+        "15": {
+            "private": 7,
+            "school": 22
+        },
+        "16": {
+            "private": 8,
+            "school": 26
+        },
+        "17": {
+            "private": 9,
+            "school": 30
+        },
+        "18": {
+            "private": 10,
+            "school": 34
+        },
+        "19": {
+            "private": 11,
+            "school": 38
+        },
+        "20": {
+            "private": 9,
+            "school": 30
+        },
+        "21": {
+            "private": 8,
+            "school": 26
+        },
+        "22": {
+            "private": 6,
+            "school": 22
+        },
+        "23": {
+            "private": 5,
+            "school": 20
+        }
+    },
+    "Wednesday": {
+        "0": {
+            "private": 5,
+            "school": 10
+        },
+        "1": {
+            "private": 5,
+            "school": 10
+        },
+        "2": {
+            "private": 5,
+            "school": 10
+        },
+        "3": {
+            "private": 5,
+            "school": 10
+        },
+        "4": {
+            "private": 5,
+            "school": 10
+        },
+        "5": {
+            "private": 5,
+            "school": 10
+        },
+        "6": {
+            "private": 6,
+            "school": 12
+        },
+        "7": {
+            "private": 6,
+            "school": 12
+        },
+        "8": {
+            "private": 16,
+            "school": 32
+        },
+        "9": {
+            "private": 12,
+            "school": 32
+        },
+        "10": {
+            "private": 11,
+            "school": 27
+        },
+        "11": {
+            "private": 9,
+            "school": 27
+        },
+        "12": {
+            "private": 8,
+            "school": 22
+        },
+        "13": {
+            "private": 7,
+            "school": 19
+        },
+        "14": {
+            "private": 7,
+            "school": 19
+        },
+        "15": {
+            "private": 8,
+            "school": 24
+        },
+        "16": {
+            "private": 9,
+            "school": 28
+        },
+        "17": {
+            "private": 10,
+            "school": 32
+        },
+        "18": {
+            "private": 11,
+            "school": 36
+        },
+        "19": {
+            "private": 12,
+            "school": 40
+        },
+        "20": {
+            "private": 10,
+            "school": 35
+        },
+        "21": {
+            "private": 9,
+            "school": 30
+        },
+        "22": {
+            "private": 7,
+            "school": 25
+        },
+        "23": {
+            "private": 6,
+            "school": 20
+        }
+    },
+    "Thursday": {
+        "0": {
+            "private": 5,
+            "school": 10
+        },
+        "1": {
+            "private": 5,
+            "school": 10
+        },
+        "2": {
+            "private": 5,
+            "school": 10
+        },
+        "3": {
+            "private": 5,
+            "school": 10
+        },
+        "4": {
+            "private": 5,
+            "school": 10
+        },
+        "5": {
+            "private": 5,
+            "school": 10
+        },
+        "6": {
+            "private": 6,
+            "school": 12
+        },
+        "7": {
+            "private": 6,
+            "school": 12
+        },
+        "8": {
+            "private": 16,
+            "school": 32
+        },
+        "9": {
+            "private": 12,
+            "school": 32
+        },
+        "10": {
+            "private": 11,
+            "school": 27
+        },
+        "11": {
+            "private": 9,
+            "school": 27
+        },
+        "12": {
+            "private": 8,
+            "school": 22
+        },
+        "13": {
+            "private": 7,
+            "school": 19
+        },
+        "14": {
+            "private": 7,
+            "school": 19
+        },
+        "15": {
+            "private": 8,
+            "school": 24
+        },
+        "16": {
+            "private": 9,
+            "school": 28
+        },
+        "17": {
+            "private": 10,
+            "school": 32
+        },
+        "18": {
+            "private": 11,
+            "school": 36
+        },
+        "19": {
+            "private": 12,
+            "school": 40
+        },
+        "20": {
+            "private": 10,
+            "school": 35
+        },
+        "21": {
+            "private": 9,
+            "school": 30
+        },
+        "22": {
+            "private": 7,
+            "school": 25
+        },
+        "23": {
+            "private": 6,
+            "school": 20
+        }
+    },
+    "Friday": {
+        "0": {
+            "private": 6,
+            "school": 12
+        },
+        "1": {
+            "private": 6,
+            "school": 12
+        },
+        "2": {
+            "private": 6,
+            "school": 12
+        },
+        "3": {
+            "private": 6,
+            "school": 12
+        },
+        "4": {
+            "private": 6,
+            "school": 12
+        },
+        "5": {
+            "private": 6,
+            "school": 12
+        },
+        "6": {
+            "private": 7,
+            "school": 14
+        },
+        "7": {
+            "private": 7,
+            "school": 14
+        },
+        "8": {
+            "private": 20,
+            "school": 35
+        },
+        "9": {
+            "private": 10,
+            "school": 35
+        },
+        "10": {
+            "private": 15,
+            "school": 25
+        },
+        "11": {
+            "private": 10,
+            "school": 25
+        },
+        "12": {
+            "private": 10,
+            "school": 25
+        },
+        "13": {
+            "private": 10,
+            "school": 20
+        },
+        "14": {
+            "private": 12,
+            "school": 25
+        },
+        "15": {
+            "private": 14,
+            "school": 30
+        },
+        "16": {
+            "private": 15,
+            "school": 35
+        },
+        "17": {
+            "private": 18,
+            "school": 40
+        },
+        "18": {
+            "private": 20,
+            "school": 45
+        },
+        "19": {
+            "private": 22,
+            "school": 50
+        },
+        "20": {
+            "private": 20,
+            "school": 45
+        },
+        "21": {
+            "private": 18,
+            "school": 40
+        },
+        "22": {
+            "private": 15,
+            "school": 35
+        },
+        "23": {
+            "private": 12,
+            "school": 30
+        }
+    },
+    "Saturday": {
+        "0": {
+            "private": 6,
+            "school": 12
+        },
+        "1": {
+            "private": 6,
+            "school": 12
+        },
+        "2": {
+            "private": 6,
+            "school": 12
+        },
+        "3": {
+            "private": 6,
+            "school": 12
+        },
+        "4": {
+            "private": 6,
+            "school": 12
+        },
+        "5": {
+            "private": 6,
+            "school": 12
+        },
+        "6": {
+            "private": 7,
+            "school": 14
+        },
+        "7": {
+            "private": 7,
+            "school": 14
+        },
+        "8": {
+            "private": 20,
+            "school": 35
+        },
+        "9": {
+            "private": 10,
+            "school": 35
+        },
+        "10": {
+            "private": 15,
+            "school": 25
+        },
+        "11": {
+            "private": 10,
+            "school": 25
+        },
+        "12": {
+            "private": 10,
+            "school": 25
+        },
+        "13": {
+            "private": 10,
+            "school": 20
+        },
+        "14": {
+            "private": 12,
+            "school": 25
+        },
+        "15": {
+            "private": 14,
+            "school": 30
+        },
+        "16": {
+            "private": 15,
+            "school": 35
+        },
+        "17": {
+            "private": 18,
+            "school": 40
+        },
+        "18": {
+            "private": 20,
+            "school": 45
+        },
+        "19": {
+            "private": 22,
+            "school": 50
+        },
+        "20": {
+            "private": 20,
+            "school": 45
+        },
+        "21": {
+            "private": 18,
+            "school": 40
+        },
+        "22": {
+            "private": 15,
+            "school": 35
+        },
+        "23": {
+            "private": 12,
+            "school": 30
+        }
+    },
+    "Sunday": {
+        "0": {
+            "private": 6,
+            "school": 12
+        },
+        "1": {
+            "private": 6,
+            "school": 12
+        },
+        "2": {
+            "private": 6,
+            "school": 12
+        },
+        "3": {
+            "private": 6,
+            "school": 12
+        },
+        "4": {
+            "private": 6,
+            "school": 12
+        },
+        "5": {
+            "private": 6,
+            "school": 12
+        },
+        "6": {
+            "private": 7,
+            "school": 14
+        },
+        "7": {
+            "private": 7,
+            "school": 14
+        },
+        "8": {
+            "private": 18,
+            "school": 35
+        },
+        "9": {
+            "private": 15,
+            "school": 35
+        },
+        "10": {
+            "private": 15,
+            "school": 30
+        },
+        "11": {
+            "private": 10,
+            "school": 30
+        },
+        "12": {
+            "private": 10,
+            "school": 25
+        },
+        "13": {
+            "private": 10,
+            "school": 20
+        },
+        "14": {
+            "private": 12,
+            "school": 25
+        },
+        "15": {
+            "private": 14,
+            "school": 30
+        },
+        "16": {
+            "private": 15,
+            "school": 35
+        },
+        "17": {
+            "private": 18,
+            "school": 40
+        },
+        "18": {
+            "private": 20,
+            "school": 45
+        },
+        "19": {
+            "private": 22,
+            "school": 50
+        },
+        "20": {
+            "private": 20,
+            "school": 45
+        },
+        "21": {
+            "private": 18,
+            "school": 40
+        },
+        "22": {
+            "private": 15,
+            "school": 35
+        },
+        "23": {
+            "private": 12,
+            "school": 30
+        }
+    }
+}

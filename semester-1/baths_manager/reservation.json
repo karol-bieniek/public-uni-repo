@@ -1,0 +1,148 @@
+{
+    "31-12-2024": {
+        "8": {
+            "private": [
+                "przyklad1",
+                "przyklad2",
+                "przyklad3"
+            ],
+            "school": [
+                "przyklad4"
+            ]
+        },
+        "9": {
+            "private": [
+                "przyklad5",
+                "przyklad6",
+                "przyklad7",
+                "przyklad8"
+            ],
+            "school": [
+                "przyklad9"
+            ]
+        },
+        "10": {
+            "private": [],
+            "school": [
+                "przyklad10"
+            ]
+        }
+    },
+    "12-01-2025": {
+        "8": {
+            "private": [
+                "przyklad11",
+                "przyklad12",
+                "przyklad13",
+                "przyklad14",
+                "przyklad15",
+                "przyklad16",
+                "przyklad17",
+                "przyklad18",
+                "przyklad19",
+                "przyklad20",
+                "przyklad21",
+                "przyklad22",
+                "przyklad23",
+                "przyklad24",
+                "przyklad25",
+                "przyklad26",
+                "przyklad27",
+                "przyklad28",
+                "przyklad29",
+                "przyklad30",
+                "przyklad31",
+                "przyklad32",
+                "przyklad33",
+                "przyklad34",
+                "przyklad35"
+            ],
+            "school": []
+        },
+        "10": {
+            "private": [
+                "przyklad36"
+            ],
+            "school": []
+        },
+        "9": {
+            "private": [
+                "przyklad37",
+                "przyklad38",
+                "przyklad39"
+            ],
+            "school": []
+        },
+        "14": {
+            "private": [
+                "przyklad40",
+                "przyklad41"
+            ],
+            "school": []
+        },
+        "5": {
+            "private": [
+                "przyklad42"
+            ],
+            "school": []
+        }
+    },
+    "12-12-2025": {
+        "12": {
+            "private": [
+                "przyklad43"
+            ],
+            "school": []
+        },
+        "13": {
+            "private": [
+                "przyklad44"
+            ],
+            "school": []
+        },
+        "14": {
+            "private": [
+                "przyklad45"
+            ],
+            "school": []
+        }
+    },
+    "30-12-2024": {
+        "8": {
+            "private": [
+                "przyklad46"
+            ],
+            "school": []
+        },
+        "15": {
+            "private": [
+                "przyklad47"
+            ],
+            "school": []
+        }
+    },
+    "28-12-2024": {
+        "12": {
+            "private": [],
+            "school": [
+                "przyklad48"
+            ]
+        },
+        "20": {
+            "private": [
+                "przyklad49"
+            ],
+            "school": [
+                "przyklad50"
+            ]
+        }
+    },
+    "11-01-2025": {
+        "9": {
+            "private": [
+                "costacostam"
+            ],
+            "school": []
+        }
+    }
+}

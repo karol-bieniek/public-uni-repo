@@ -1,0 +1,27 @@
+.lessonWrapper {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: var(--spacing-xl);
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+}
+
+
+.lessonWraper hr {
+    border: none;
+    border-top: 1px solid #e2e8f0;
+    margin: var(--spacing-xl) 0;
+}
+
+
+
+
+
+.image {
+    height: auto;
+    border-radius: var(--radius-sm);
+    display: block;
+    margin: 0 auto;
+    object-fit: cover;
+}

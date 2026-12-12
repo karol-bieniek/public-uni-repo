@@ -1,0 +1,24 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+/venv
+.venv/
+.vscode
+node_modules/
+package-lock.json
+package.json
+tests/venv/
+
+# Environment variables & secrets
+.env
+*.env
+.env.*
+backend/app/.env
+backend/.env
+frontend/.env
+frontend/.env.*
+
+# Do not ignore example env files
+!.env-example
+!.env.example

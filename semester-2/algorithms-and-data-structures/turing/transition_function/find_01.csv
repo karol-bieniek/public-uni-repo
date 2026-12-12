@@ -1,0 +1,6 @@
+current_state,current_symbol,new_symbol,direction,new_state
+init,1,1,R,init
+init,0,0,R,init
+init,0,0,R,zero
+zero,1,1,R,one
+one,_,_,*,halt

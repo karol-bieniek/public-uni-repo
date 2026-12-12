@@ -1,0 +1,99 @@
+
+.wrapper {
+    background-color: var(--bg-secondary);
+    padding: var(--spacing-lg);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    margin: var(--spacing-md) 0;
+}
+
+.header {
+    margin-bottom: var(--spacing-lg);
+    font-size: var(--font-size-lg);
+    color: var(--text-primary);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-bottom: 2px solid var(--bg-primary);
+    padding-bottom: var(--spacing-sm);
+}
+
+.lessonsPlaceHolder {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--spacing-md);
+    margin-bottom: var(--spacing-sm);
+    background-color: var(--bg-primary);
+    border-radius: var(--radius-md);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+}
+
+.lessonsPlaceHolder:last-child {
+    margin-bottom: 0;
+}
+
+.lessonsPlaceHolder:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-sm);
+    background-color: #f1f5f9;
+}
+
+.lessonName {
+    font-weight: 500;
+    color: var(--text-primary);
+    font-size: var(--font-size-base);
+}
+
+
+.lessonCheck {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 22px;
+    height: 22px;
+    border: 2px solid var(--brand-color);
+    border-radius: var(--radius-sm);
+    background-color: var(--bg-secondary);
+    cursor: pointer;
+    position: relative;
+    transition: all 0.2s ease;
+}
+
+.lessonCheck:checked {
+    background-color: var(--success-color);
+    border-color: var(--success-color);
+}
+
+.lessonCheck:checked::after {
+    content: '';
+    position: absolute;
+    left: 6px;
+    top: 2px;
+    width: 6px;
+    height: 11px;
+    border: solid white;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+.lessonCheck:focus {
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+.locked {
+    opacity: 0.6;
+    cursor: not-allowed;
+    background-color: #f8f9fa;
+}
+
+.locked:hover {
+    transform: none;
+    box-shadow: none;
+    background-color: #f8f9fa;
+}
+
+.lessonCheck:disabled {
+    cursor: not-allowed;
+    border-color: #ccc;
+    background-color: #e9ecef;
+}

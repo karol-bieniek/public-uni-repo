@@ -1,0 +1,254 @@
+{
+    "25-12-3024": {
+        "8": {
+            "private": [
+                "ala",
+                "przyklad1",
+                "przyklad2"
+            ],
+            "school": [
+                "Sp1"
+            ]
+        },
+        "9": {
+            "private": [
+                "przyklad3",
+                "przyklad4",
+                "przyklad5",
+                "przyklad6"
+            ],
+            "school": [
+                "jest1"
+            ]
+        },
+        "10": {
+            "private": [
+                "Test1",
+                "przyklad1",
+                "przyklad2",
+                "Test",
+                "przyklad1",
+                "przyklad2",
+                "przyklad3",
+                "przyklad7",
+                "przyklad8",
+                "przyklad3",
+                "przyklad9",
+                "przyklad10",
+                "przyklad3",
+                "przyklad11",
+                "przyklad12",
+                "przyklad13",
+                "przyklad14",
+                "przyklad15",
+                "przyklad16",
+                "przyklad17"
+            ],
+            "school": [
+                "przyklad_szko\u0142ka"
+            ]
+        }
+    },
+    "26-12-3024": {
+        "8": {
+            "private": [
+                "luke950, luke@o2.pl",
+                "luke648, luke@o2.pl",
+                "luke669, luke@o2.pl"
+            ],
+            "school": [
+                "sp295, sp@o2.pl"
+            ]
+        },
+        "9": {
+            "private": [
+                "luke669, luke@o2.pl"
+            ],
+            "school": [
+                "sp295, sp@o2.pl"
+            ]
+        },
+        "10": {
+            "private": [
+                "luke669, luke@o2.pl"
+            ],
+            "school": [
+                "sp295, sp@o2.pl"
+            ]
+        },
+        "11": {
+            "private": [
+                "luke669, luke@o2.pl"
+            ],
+            "school": [
+                "sp295, sp@o2.pl"
+            ]
+        },
+        "12": {
+            "private": [],
+            "school": []
+        }
+    },
+    "27-12-3024": {
+        "8": {
+            "private": [
+                "testtest",
+                "przyklad1",
+                "przyklad2",
+                "przyklad18",
+                "przyklad19"
+            ],
+            "school": []
+        },
+        "9": {
+            "private": [
+                "przyklad20",
+                "przyklad21",
+                "przyklad22",
+                "przyklad23",
+                "przyklad24"
+            ],
+            "school": []
+        },
+        "10": {
+            "private": [
+                "Maciek",
+                "przyklad1",
+                "przyklad2",
+                "Ala",
+                "przyklad1"
+            ],
+            "school": []
+        },
+        "11": {
+            "private": [],
+            "school": []
+        },
+        "12": {
+            "private": [],
+            "school": []
+        },
+        "13": {
+            "private": [],
+            "school": []
+        },
+        "14": {
+            "private": [],
+            "school": []
+        }
+    },
+    "28-12-3024": {
+        "8": {
+            "private": [
+                "John",
+                "przyklad1",
+                "przyklad2",
+                "przyklad18",
+                "przyklad19"
+            ],
+            "school": []
+        },
+        "9": {
+            "private": [
+                "przyklad3",
+                "przyklad25",
+                "przyklad26",
+                "przyklad23",
+                "przyklad24"
+            ],
+            "school": []
+        },
+        "10": {
+            "private": [
+                "Jan Nowak",
+                "przyklad1",
+                "przyklad2",
+                "Jan Kowalski",
+                "przyklad1",
+                "przyklad1",
+                "przyklad1",
+                "przyklad1",
+                "przyklad1",
+                "przyklad1",
+                "przyklad1",
+                "przyklad1",
+                "przyklad1",
+                "przyklad1",
+                "przyklad1",
+                "przyklad1",
+                "przyklad1",
+                "przyklad1",
+                "przyklad1",
+                "przyklad1",
+                "przyklad1",
+                "przyklad1",
+                "przyklad1"
+            ],
+            "school": []
+        },
+        "11": {
+            "private": [
+                "przyklad27",
+                "przyklad28",
+                "przyklad19",
+                "przyklad19",
+                "przyklad29"
+            ],
+            "school": []
+        },
+        "12": {
+            "private": [
+                "przyklad27",
+                "przyklad28",
+                "przyklad19",
+                "przyklad19",
+                "przyklad29"
+            ],
+            "school": []
+        },
+        "13": {
+            "private": [
+                "przyklad27",
+                "przyklad28",
+                "przyklad19",
+                "przyklad19",
+                "przyklad29"
+            ],
+            "school": []
+        },
+        "14": {
+            "private": [
+                "przyklad27",
+                "przyklad28",
+                "przyklad19",
+                "przyklad19",
+                "przyklad29"
+            ],
+            "school": []
+        },
+        "15": {
+            "private": [
+                "przyklad27",
+                "przyklad28",
+                "przyklad19",
+                "przyklad19",
+                "przyklad29"
+            ],
+            "school": []
+        }
+    },
+    "29-12-3024": {
+        "8": {
+            "private": [],
+            "school": []
+        },
+        "14": {
+            "private": [],
+            "school": []
+        },
+        "13": {
+            "private": [],
+            "school": []
+        }
+    }
+}
